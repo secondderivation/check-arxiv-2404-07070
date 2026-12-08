@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 2404.07070v1"
+version: 0.1.0-rc2
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-2404-07070
+references:
+  - type: article
+    title: "Model-independent cosmographic constraints from DESI 2024"
+    authors:
+      - name: "O. Luongo"
+      - name: "M. Muccino"
+    url: https://arxiv.org/abs/2404.07070v1

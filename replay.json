@@ -1,0 +1,10 @@
+[
+  {
+    "script": "c1_algebra.py",
+    "output": "c1_algebra.json"
+  },
+  {
+    "script": "c2_c3_table1.py",
+    "output": "c2_c3_table1.json"
+  }
+]

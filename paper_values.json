@@ -1,0 +1,23 @@
+{
+ "_about": "Journal Table 1 of A&A 690, A40 (identical to arXiv v1 Table tab:inferredvalues), transcribed by hand by Claude A on 2026-11-30 from T1.html and checked against the TeX. Errors: sym = symmetric; up/down = asymmetric (+up, -down). Bounds column = whose model parameters were used. Worked examples Eqs. (7), (9), (12) included.",
+ "table1": [
+  {"model": "LCDM", "bounds": "Planck", "Om": [0.310, 0.007], "w0": [-1, 0], "wa": null,
+   "q0": {"v": -0.535, "sym": 0.011}, "j0": {"v": 1, "sym": 0}, "s0": {"v": -0.395, "sym": 0.033}},
+  {"model": "LCDM", "bounds": "DESI", "Om": [0.307, 0.005], "w0": [-1, 0], "wa": null,
+   "q0": {"v": -0.540, "sym": 0.008}, "j0": {"v": 1, "sym": 0}, "s0": {"v": -0.381, "sym": 0.023}},
+  {"model": "wCDM", "bounds": "Planck", "Om": [0.310, 0.007], "w0": [-0.960, 0.080], "wa": null,
+   "q0": {"v": -0.494, "sym": 0.093}, "j0": {"v": 0.881, "sym": 0.230}, "s0": {"v": -0.564, "sym": 0.230}},
+  {"model": "wCDM", "bounds": "DESI", "Om": [0.317, 0.007], "w0": [-0.967, 0.024], "wa": null,
+   "q0": {"v": -0.491, "sym": 0.034}, "j0": {"v": 0.902, "sym": 0.070}, "s0": {"v": -0.566, "sym": 0.070}},
+  {"model": "CPL", "bounds": "Planck", "Om": [0.310, 0.007], "w0": [-0.957, 0.080], "wa": {"v": -0.290, "up": 0.320, "down": 0.260},
+   "q0": {"v": -0.490, "sym": 0.093}, "j0": {"v": 0.572, "up": 0.563, "down": 0.501}, "s0": {"v": -1.806, "up": 1.421, "down": 1.166}},
+  {"model": "CPL", "bounds": "DESI", "Om": [0.316, 0.007], "w0": [-0.727, 0.067], "wa": {"v": -1.050, "up": 0.310, "down": 0.270},
+   "q0": {"v": -0.246, "sym": 0.076}, "j0": {"v": -0.688, "up": 0.428, "down": 0.387}, "s0": {"v": -2.839, "up": 1.311, "down": 1.237}}
+ ],
+ "worked_examples": [
+  {"eq": "7", "model": "LCDM", "Om": 0.3, "q0": -0.55, "j0": 1, "s0": -0.35, "digits": 2},
+  {"eq": "9", "model": "wCDM", "Om": 0.3, "w0": -0.9, "q0": -0.445, "j0": 0.717, "s0": -0.706, "digits": 3},
+  {"eq": "12", "model": "CPL", "Om": 0.3, "w0": -0.9, "wa": 0.5, "q0": -0.445, "j0": 1.242, "s0": 1.155, "digits": 3}
+ ],
+ "caption": "Values of the cosmographic coefficients inferred from the theoretical cosmographic sets for each model, namely Eqs. (6), (8), and (11). [...] The corresponding error bars were computed through a logarithmic error propagation."
+}

@@ -1,0 +1,21 @@
+{
+  "paper": "2404.07070v1",
+  "url": "https://arxiv.org/abs/2404.07070v1",
+  "source_files": [
+    {
+      "name": "2404.07070v1.pdf",
+      "sha256": "11106ddeaadda2a7e962564b1cd7f98d8e566e8efd8f42edd806addb4eff3d86"
+    },
+    {
+      "name": "2404.07070v1-src.tar.gz",
+      "sha256": "07872be2f6910ad993744496054bb53b0485a9d1510a276241f34d175eff59f3"
+    },
+    {
+      "name": "src-v1/cosmography_DESI_v1.tex",
+      "sha256": "e3f18cf305d5e4c921373435b19357253f87f0e430909db7b7d1ee214cd2a70e"
+    }
+  ],
+  "protocol_sha256": "d5973e39a06f7768de2a00c28bd001e46509c5af5655263cee1cd7fcb84dad6b",
+  "first_pass_ledger_commit": "d85b4570ee026c053fec5cf17980fc35f100343a",
+  "inputs": "The numeric transcriptions or synthetic controls are included. Original paper files are identified here by hash."
+}
